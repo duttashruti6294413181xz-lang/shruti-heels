@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shruti | Luxury Heels</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#111;
+  color:#fff;
+}
+
+/* HEADER */
+header{
+  background:#000;
+  padding:18px 20px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:10px;
+}
+
+header h1{
+  font-family:'Playfair Display',serif;
+  letter-spacing:3px;
+  font-size:28px;
+}
+
+nav a{
+  color:#fff;
+  text-decoration:none;
+  margin:0 12px;
+  font-size:14px;
+}
+
+/* HERO */
+.hero{
+  height:85vh;
+  background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.7)),
+  url("https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg") center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:20px;
+}
+
+.hero h2{
+  font-family:'Playfair Display',serif;
+  font-size:42px;
+  margin-bottom:10px;
+}
+
+.hero p{
+  font-size:16px;
+  margin-bottom:20px;
+  opacity:.9;
+}
+
+.btn{
+  background:#c59d5f;
+  color:#000;
+  border:none;
+  padding:14px 36px;
+  border-radius:30px;
+  font-size:16px;
+  cursor:pointer;
+}
+
+/* SECTION */
+section{
+  padding:60px 20px;
+}
+
+.section-title{
+  text-align:center;
+  font-family:'Playfair Display',serif;
+  font-size:32px;
+  margin-bottom:40px;
+}
+
+/* PRODUCTS */
+.products{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:25px;
+}
+
+.product{
+  background:#000;
+  border-radius:20px;
+  overflow:hidden;
+  text-align:center;
+  box-shadow:0 15px 30px rgba(0,0,0,.6);
+}
+
+.product img{
+  width:100%;
+  height:300px;
+  object-fit:cover;
+}
+
+.product h3{
+  margin:15px 0 5px;
+}
+
+.price{
+  color:#c59d5f;
+  font-weight:500;
+}
+
+.cart-btn{
+  margin:15px;
+  background:#c59d5f;
+  color:#000;
+  border:none;
+  padding:10px 22px;
+  border-radius:25px;
+  cursor:pointer;
+}
+
+/* CART FLOAT */
+#cartBtn{
+  position:fixed;
+  right:15px;
+  bottom:15px;
+  background:#000;
+  padding:12px 18px;
+  border-radius:40px;
+  font-size:14px;
+  cursor:pointer;
+}
+
+/* CART BOX */
+#cartBox{
+  display:none;
+  position:fixed;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  background:#fff;
+  color:#000;
+  width:90%;
+  max-width:380px;
+  padding:20px;
+  border-radius:20px;
+}
+
+#cartBox h3{
+  text-align:center;
+  margin-bottom:10px;
+}
+
+.cart-item{
+  font-size:14px;
+  margin:6px 0;
+}
+
+.total{
+  margin-top:10px;
+  font-weight:600;
+}
+
+.close{
+  float:right;
+  background:#000;
+  color:#fff;
+  border:none;
+  padding:4px 10px;
+  border-radius:10px;
+}
+
+/* SOCIAL */
+.social{
+  position:fixed;
+  left:15px;
+  bottom:15px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.social a{
+  text-decoration:none;
+  color:#fff;
+  padding:10px 16px;
+  border-radius:30px;
+  font-size:14px;
+}
+
+.whatsapp{background:#25D366}
+.instagram{background:#E1306C}
+
+/* FOOTER */
+footer{
+  background:#000;
+  text-align:center;
+  padding:15px;
+  font-size:13px;
+  margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Shruti</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Collection</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>Luxury Heels by Shruti</h2>
+    <p>Every step deserves elegance</p>
+    <button class="btn">Shop Now</button>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Our Collection</h2>
+
+  <div class="products">
+
+    <div class="product">
+      <img src="https://images.pexels.com/photos/19090/pexels-photo.jpg">
+      <h3>Classic Black Heels</h3>
+      <p class="price">₹3,999</p>
+      <button class="cart-btn" onclick="add('Classic Black Heels',3999)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://images.pexels.com/photos/267202/pexels-photo-267202.jpeg">
+      <h3>Nude Elegance</h3>
+      <p class="price">₹4,499</p>
+      <button class="cart-btn" onclick="add('Nude Elegance',4499)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://images.pexels.com/photos/292999/pexels-photo-292999.jpeg">
+      <h3>Golden Party Heels</h3>
+      <p class="price">₹5,299</p>
+      <button class="cart-btn" onclick="add('Golden Party Heels',5299)">Add to Cart</button>
+    </div>
+
+  </div>
+</section>
+
+<div id="cartBtn" onclick="openCart()">🛒 Cart (<span id="count">0</span>)</div>
+
+<div id="cartBox">
+  <button class="close" onclick="closeCart()">X</button>
+  <h3>Your Cart</h3>
+  <div id="items"></div>
+  <p class="total">Total: ₹<span id="total">0</span></p>
+  <button class="btn" onclick="order()">Order on WhatsApp</button>
+</div>
+
+<div class="social">
+  <a class="whatsapp" href="https://wa.me/916294413181" target="_blank">WhatsApp</a>
+  <a class="instagram" href="https://instagram.com/" target="_blank">Instagram</a>
+</div>
+
+<footer>
+© 2026 Shruti · Luxury Heels
+</footer>
+
+<script>
+let cart=[],total=0;
+
+function add(name,price){
+  cart.push({name,price});
+  total+=price;
+  document.getElementById("count").innerText=cart.length;
+}
+
+function openCart(){
+  document.getElementById("cartBox").style.display="block";
+  let html="";
+  cart.forEach(i=>html+=`<div class="cart-item">${i.name} - ₹${i.price}</div>`);
+  document.getElementById("items").innerHTML=html;
+  document.getElementById("total").innerText=total;
+}
+
+function closeCart(){
+  document.getElementById("cartBox").style.display="none";
+}
+
+function order(){
+  let msg="Hello Shruti, I want to order:%0A";
+  cart.forEach(i=>msg+=`${i.name} - ₹${i.price}%0A`);
+  msg+=`Total: ₹${total}`;
+  window.open("https://wa.me/916294413181?text="+msg);
+}
+</script>
+
+</body>
+</html>
